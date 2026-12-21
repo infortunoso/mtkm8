@@ -1,6 +1,6 @@
 # **Criado para facilitar o desbloqueio e o reparo de tablets Multilaser M8**
 
-## PIX (ajude este pobre esfomeado 😂)
+## PIX (ajude este pobre esfomeado kkkkkk)
 94aafacd-c37f-4da1-8d65-a0a6c697a793
 
 ## Modo de uso 
