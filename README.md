@@ -9,6 +9,9 @@ Fork simples de [mtkclient](github.com/bkerler/mtkclient)
 2. Executar `Desbloq.py` normalmente 
 3. Si td deu certo ja pode ser feliz
 
+## Aviso
+Nao e possivel usar uma custom rom, foi testado com crdroid 9 e so foi problemas com firmas etc.
+
 ## Sobre o projeto
 
 Fork simples do [mtkclient](https://github.com/bkerler/mtkclient), com o preloader incluído.
