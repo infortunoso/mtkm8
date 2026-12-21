@@ -5,8 +5,8 @@
 
 ## Modo de uso 
 Fork simples de [mtkclient](github.com/bkerler/mtkclient)
-1. Gere as partiçoes GPT com 'python3 mtk.py printgpt --preloader=assets/preloader_nb803.bin' e verifique ser o mesmo modelo que [PrintGPT incluido](https://github.com/infortunoso/mtkm8/blob/main/assets/GPTest.txt)
-2. Executar 'Desbloq.py' normalmente 
+1. Gere as partiçoes GPT com `python3 mtk.py printgpt --preloader=assets/preloader_nb803.bin` e verifique ser o mesmo modelo que [PrintGPT incluido](https://github.com/infortunoso/mtkm8/blob/main/assets/GPTest.txt)
+2. Executar `Desbloq.py` normalmente 
 3. Si td deu certo ja pode ser feliz
 
 ## Sobre o projeto
